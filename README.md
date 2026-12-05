@@ -2,7 +2,7 @@
 
 **Module:** Explainable and Ethical AI — PGDip Artificial Intelligence (Human Centred)  
 **Institution:** Bournemouth University, UK  
-**Grade:** Near First Class 
+**Grade:** Near First Class (68%) but finalscore capped to 50% after missing the submission deadline on the first attempt after my car accident in London
 **Year:** 2025  
 
 ---
